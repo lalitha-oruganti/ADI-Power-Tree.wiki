@@ -1,0 +1,34 @@
+# Cyclone® V E Development Kit
+
+The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for evaluating the performance and features of the Intel Cyclone 10 LP FPGA device. The evaluation kit includes a RoHS and CE compliant Intel Cyclone 10 LP FPGA Evaluation Board. 
+
+### Features
+
+* Intel® Cyclone® 10 LP FPGA (P/N: 10CL025YU256I7G) with 25K LEs
+* Intel® MAX® 10 FPGA with pre-programmed System Manager ASSP functions (Not user programmable)
+* 1 ADC with 9 input channels in Intel® MAX® 10 FPGA
+* 10/100/1000Mbps Ethernet with RGMII Interface to Intel® Cyclone® 10 LP FPGA
+* 128Mbit 8-bit width HyperRAM memory
+* 100 MBs throughput @ only 400 LE's and 12 I/O
+
+
+<p align="center">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Evaluation%20Kit.jpg" alt-text="10 LP FPGA Board Image">
+</p>
+
+<p align="center"><strong>MAX 10 NEEK Development Kit</strong></p>
+
+<br><br>
+
+<p align="center">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Block%20diagram.jpg" alt-text="10 LP FPGA block diagram" width="800">
+</p>
+<p align="center"><strong>Power Tree for the MAX 10 NEEK Development Kit</strong></p>
+<br><br>
+
+### ADI Power Products
+
+| Product | Description | Buy Now |
+|---------|-------------|---------|
+| LTC3374A | High Accuracy 8-Channel Parallelable 1A Buck DC/DCs | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
+
