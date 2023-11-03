@@ -13,7 +13,7 @@ The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for 
 
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Evaluation%20Kit.jpg" alt-text="10 LP FPGA Board Image">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Evaluation%20Kit.png" alt-text="10 LP FPGA Board Image">
 </p>
 
 <p align="center"><strong>MAX 10 NEEK Development Kit</strong></p>
@@ -21,7 +21,7 @@ The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for 
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Block%20diagram.jpg" alt-text="10 LP FPGA block diagram" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Block%20diagram.jpg" alt-text="10 LP FPGA block diagram" width="800">
 </p>
 <p align="center"><strong>Power Tree for the MAX 10 NEEK Development Kit</strong></p>
 <br><br>
