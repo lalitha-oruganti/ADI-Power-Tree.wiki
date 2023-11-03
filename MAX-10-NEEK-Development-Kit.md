@@ -12,7 +12,7 @@ The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based up
 * 144 18 × 18 Multiplier
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/MAX10-removebg-preview.png" alt-text="MAX 10 NEEK Board Image">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/MAX10-removebg-preview.png" alt-text="MAX 10 NEEK Board Image">
 </p>
 
 <p align="center"><strong>MAX 10 NEEK Development Kit</strong></p>
@@ -20,7 +20,7 @@ The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based up
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/MAX%2010%20NEEK%20Development%20Kit%20Block%20diagram-1.jpg" alt-text="MAX 10 NEEK block diagram" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/MAX%2010%20NEEK%20Development%20Kit%20Block%20diagram-1.jpg" alt-text="MAX 10 NEEK block diagram" width="800">
 </p>
 <p align="center"><strong>Power Tree for the MAX 10 NEEK Development Kit</strong></p>
 <br><br>
