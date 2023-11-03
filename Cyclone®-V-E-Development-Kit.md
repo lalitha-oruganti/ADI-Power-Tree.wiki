@@ -1,34 +1,39 @@
 # Cyclone® V E Development Kit
 
-The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for evaluating the performance and features of the Intel Cyclone 10 LP FPGA device. The evaluation kit includes a RoHS and CE compliant Intel Cyclone 10 LP FPGA Evaluation Board. 
+Cyclone® V E development kit offers a comprehensive general-purpose development platform for many markets and applications, such as industrial communications and automation applications. This kit gives industrial equipment designers greater flexibility in implementing real-time Ethernet communications with Industrial Ethernet intellectual property (IP) cores.
 
 ### Features
 
-* Intel® Cyclone® 10 LP FPGA (P/N: 10CL025YU256I7G) with 25K LEs
-* Intel® MAX® 10 FPGA with pre-programmed System Manager ASSP functions (Not user programmable)
-* 1 ADC with 9 input channels in Intel® MAX® 10 FPGA
-* 10/100/1000Mbps Ethernet with RGMII Interface to Intel® Cyclone® 10 LP FPGA
-* 128Mbit 8-bit width HyperRAM memory
-* 100 MBs throughput @ only 400 LE's and 12 I/O
+* Cyclone® V E FPGA - 5CEFA7F31I7N
+* MAX® V CPLD - 5M2210ZF256I5N system controller
+* On-board USB-Blaster II cable (USB, PHY, MAX V CPLD) and JTAG direct via JTAG header 
+* Multiple banks of DDR3 and LPDDR2 memory
+* LCD character display, LEDs, user switches, USB, and RJ-45 connectors
+
 
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Evaluation%20Kit.jpg" alt-text="10 LP FPGA Board Image">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Cyclone_V_E_Development_Kit.png" alt-text="Cyclone® V E Development Kit">
 </p>
 
-<p align="center"><strong>MAX 10 NEEK Development Kit</strong></p>
+<p align="center"><strong>Cyclone® V E Development Kit</strong></p>
 
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Block%20diagram.jpg" alt-text="10 LP FPGA block diagram" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%20Cyclone%20V%20E%20Development%20Kit%20Block%20diagram-2.jpg" alt-text="Cyclone® V E Development Kit block diagram" width="800">
 </p>
-<p align="center"><strong>Power Tree for the MAX 10 NEEK Development Kit</strong></p>
+<p align="center"><strong>Power Tree for the Cyclone® V E Development Kit</strong></p>
 <br><br>
 
 ### ADI Power Products
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTC3374A | High Accuracy 8-Channel Parallelable 1A Buck DC/DCs | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
-
+| LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | https://www.arrow.com/en/products/search?q=LTC3855&r=true |
+| LTC3026 | 1.5A Low Input Voltage VLDO Linear Regulator | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
+| LTC3608 | 18V, 8A Monolithic Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3608&r=true |
+| LTC3600 | 15V, 1.5A Synchronous Rail-to-Rail Single Resistor Step-Down Regulator | https://www.arrow.com/en/products/search?q=LTC3600&r=true |
+| LT3009 | 3µA IQ, 20mA Low Dropout Linear Regulators | https://www.arrow.com/en/products/search?q=LT3009&r=true |
+| LTC3025-1 | 500mA Micropower VLDO Linear Regulators | https://www.arrow.com/en/products/search?q=LTC3025-1&r=true |
+| LTC3103 | 1.8μA Quiescent Current, 15V, 300mA Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3103&r=true |
