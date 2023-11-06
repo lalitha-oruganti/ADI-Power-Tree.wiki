@@ -1,27 +1,31 @@
 # Cyclone® V GT FPGA Development Kit
 
-Cyclone® V E development kit offers a comprehensive general-purpose development platform for many markets and applications, such as industrial communications and automation applications. This kit gives industrial equipment designers greater flexibility in implementing real-time Ethernet communications with Industrial Ethernet intellectual property (IP) cores.
+The Cyclone® V GT FPGA development kit can be used to prototype Cyclone® V GT FPGA or Cyclone® V GX FPGA applications. It offers a quick and simple way
+to develop low-cost and low-power FPGA system-level designs and achieve rapid results.
 
 ### Features
 
-* Cyclone® V E FPGA - 5CEFA7F31I7N
-* MAX® V CPLD - 5M2210ZF256I5N system controller
-* On-board USB-Blaster II cable (USB, PHY, MAX V CPLD) and JTAG direct via JTAG header 
-* Multiple banks of DDR3 and LPDDR2 memory
-* LCD character display, LEDs, user switches, USB, and RJ-45 connectors
+* FPGA prototyping
+* FPGA power measurement
+* Transceiver I/O performance up to 5.0Gbps
+* PCI Express® (PCIe®) Gen 2 x4 (at 5.0Gbps per lane)
+* Endpoint or root port support
+* 1Gb x16 sync flash
+* 384MB x40 hard memory controller (HMC) DDR3 SDRAM with ECC
+* 512MB x64 soft memory controller (SMC) DDR3 SDRAM
 
 
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Cyclone_V_E_Development_Kit.png" alt-text="Cyclone® V E Development Kit">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/cyclone-v-gt-board.png.rendition.intel.web.480.270.png" alt-text="Cyclone® V GT FPGA Development Kit">
 </p>
 
-<p align="center"><strong>Cyclone® V E Development Kit</strong></p>
+<p align="center"><strong>Cyclone® V GT FPGA Development Kit</strong></p>
 
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%20Cyclone%20V%20E%20Development%20Kit%20Block%20diagram-2.jpg" alt-text="Cyclone® V E Development Kit block diagram" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%20Cyclone%20V%20GT%20FPGA%20Development%20Kit%20Block%20diagram%20-%203.jpg" alt-text="Cyclone® V GT FPGA Development Kit block diagram" width="800">
 </p>
 <p align="center"><strong>Power Tree for the Cyclone® V E Development Kit</strong></p>
 <br><br>
@@ -30,10 +34,12 @@ Cyclone® V E development kit offers a comprehensive general-purpose development
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | https://www.arrow.com/en/products/search?q=LTC3855&r=true |
-| LTC3026 | 1.5A Low Input Voltage VLDO Linear Regulator | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
+| LTC3613 | 24V, 15A Monolithic Step-Down Regulator with Differential Output Sensing | https://www.arrow.com/en/products/search?q=LTC3613&r=true |
+| LTC3605 | 15V, 5A Synchronous Step-Down Regulator | https://www.arrow.com/en/products/search?q=LTC3605&r=true |
 | LTC3608 | 18V, 8A Monolithic Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3608&r=true |
-| LTC3600 | 15V, 1.5A Synchronous Rail-to-Rail Single Resistor Step-Down Regulator | https://www.arrow.com/en/products/search?q=LTC3600&r=true |
+| LT3022 | 1A, 0.9V to 10V, Very Low Dropout Linear Regulator | https://www.arrow.com/en/products/search?q=LTC3022&r=true |
+| LT3085 | Adjustable 500mA Single Resistor Low Dropout Regulator | https://www.arrow.com/en/products/search?q=LT3085&r=true |
 | LT3009 | 3µA IQ, 20mA Low Dropout Linear Regulators | https://www.arrow.com/en/products/search?q=LT3009&r=true |
 | LTC3025-1 | 500mA Micropower VLDO Linear Regulators | https://www.arrow.com/en/products/search?q=LTC3025-1&r=true |
-| LTC3103 | 1.8μA Quiescent Current, 15V, 300mA Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3103&r=true |
+| LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | https://www.arrow.com/en/products/search?q=LTC3855&r=true |
+
