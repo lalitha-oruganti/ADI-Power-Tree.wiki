@@ -28,12 +28,12 @@ Cyclone® V E development kit offers a comprehensive general-purpose development
 
 ### ADI Power Products
 
-| Product | Description | Buy Now |
-|---------|-------------|---------|
-| LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | https://www.arrow.com/en/products/search?q=LTC3855&r=true |
-| LTC3026 | 1.5A Low Input Voltage VLDO Linear Regulator | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
-| LTC3608 | 18V, 8A Monolithic Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3608&r=true |
-| LTC3600 | 15V, 1.5A Synchronous Rail-to-Rail Single Resistor Step-Down Regulator | https://www.arrow.com/en/products/search?q=LTC3600&r=true |
-| LT3009 | 3µA IQ, 20mA Low Dropout Linear Regulators | https://www.arrow.com/en/products/search?q=LT3009&r=true |
-| LTC3025-1 | 500mA Micropower VLDO Linear Regulators | https://www.arrow.com/en/products/search?q=LTC3025-1&r=true |
-| LTC3103 | 1.8μA Quiescent Current, 15V, 300mA Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3103&r=true |
+|  Product  | Description | Buy Now |
+|-----------|-------------|---------|
+|  LTC3855  | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | https://www.arrow.com/en/products/search?q=LTC3855&r=true |
+|  LTC3026  | 1.5A Low Input Voltage VLDO Linear Regulator | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
+|  LTC3608  | 18V, 8A Monolithic Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3608&r=true |
+|  LTC3600  | 15V, 1.5A Synchronous Rail-to-Rail Single Resistor Step-Down Regulator | https://www.arrow.com/en/products/search?q=LTC3600&r=true |
+|  LT3009   | 3µA IQ, 20mA Low Dropout Linear Regulators | https://www.arrow.com/en/products/search?q=LT3009&r=true |
+|  LTC3025-1 | 500mA Micropower VLDO Linear Regulators | https://www.arrow.com/en/products/search?q=LTC3025-1&r=true |
+|  LTC3103  | 1.8μA Quiescent Current, 15V, 300mA Synchronous Step-Down DC/DC Converter | https://www.arrow.com/en/products/search?q=LTC3103&r=true |
