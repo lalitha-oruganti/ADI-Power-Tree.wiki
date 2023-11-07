@@ -15,7 +15,6 @@ The DE0-Nano-SoC development kit from Terasic presents a robust hardware design 
 
 
 
-
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Terasic%20DE0-Nano-SoC%20Kit.jpg" alt-text="Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="650">
 </p>
