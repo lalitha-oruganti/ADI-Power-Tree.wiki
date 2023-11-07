@@ -1,11 +1,11 @@
-# Cyclone® V GT FPGA Development Kit
+# Terasic DE1-SoC Development Kit
 
 The DE1-SoC development kit presents a robust hardware design platform built around the Intel® System-on-Chip (SoC) FPGA, which combines the latest dual-core ARM® Cortex®-A9 embedded cores with industry-leading programmable logic for ultimate design flexibility.
 
 ### Features
 
 * Cyclone® V SoC 5CSEMA5F31C6 device
-* Dual-core ARM® Cortex®-A9 (HPS) 
+* Dual-core ARM® Cortex®-A9 (HPS)
 * 85K programmable logic elements
 * 4,450Kbits embedded memory
 * 6 fractional PLLs
