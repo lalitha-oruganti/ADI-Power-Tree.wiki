@@ -40,8 +40,8 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 ### ADI Power Products
 
 | Product | Description | Buy Now |
-|---------|----------|------------|
-| MAX16545b | Integrated Protection IC on 12V Bus with an Integrated MOSFET, Lossless Current Sensing, and PMBus Interface | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true)|
+|---------|-------------|---------|
+| MAX16545b | Integrated Protection IC on 12V Bus with an Integrated MOSFET, <br>Lossless Current Sensing, and PMBus Interface | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true)|
 | LTC4357 | Positive High Voltage Ideal Diode Controller | [Buy LTC4357](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
 | LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LT3080-1](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
 | LTC3888 | Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management | [Buy LTC3888](https://www.arrow.com/en/products/search?q=LTC3888&r=true)|
