@@ -52,4 +52,4 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 | LTM4681 | Quad 31.25A or Single 125A μModule Regulator with Digital Power System Management | [Buy LTM4681](https://www.arrow.com/en/products/search?q=LTM4681&r=true)|
 | LTM4647 | 30A DC/DC Step-Down μModule Regulator | [Buy LTM4647](https://www.arrow.com/en/products/search?q=LTM4647&r=true)|
 | ADP171 | 300 mA, Low Quiescent Current, adjustable output, CMOS Linear Regulator | [Buy ADP171](https://www.arrow.com/en/products/search?q=ADP171&r=true)|
-| LTM4686 | Ultrathin Dual 10A or Single 20A μModule Regulator with<br> Digital Power System Management | [Buy LTM4686](https://www.arrow.com/en/products/search?q=LTM4686&r=true)|
+| LTM4686 | Ultrathin Dual 10A or Single 20A μModule Regulator with <br>Digital Power System Management | [Buy LTM4686](https://www.arrow.com/en/products/search?q=LTM4686&r=true)|
