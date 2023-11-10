@@ -51,7 +51,7 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
 | Product | Description | Buy Now |
 |---------|-------------|---------|
 | LTC4357 | Positive High Voltage Ideal Diode Controller | [Buy LTC4357](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
-| LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LT3080-1](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
+| LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LTC4359](https://www.arrow.com/en/products/search?q=LTC4359&r=true)|
 | LTC4365 | Overvoltage, Undervoltage and Reverse Supply Protection Controller | [Buy LTC4365](https://www.arrow.com/en/products/search?q=LTC4365&r=true)|
 | LTC3888-1 | Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management | [Buy LTC3888-1](https://www.arrow.com/en/products/search?q=LTC3888-1&r=true)|
 | LTC7051 | SilentMOS Smart Power Stage in 5mm × 8mm LQFN | [Buy LTC7051](https://www.arrow.com/en/products/search?q=LTC7051&r=true)|
