@@ -61,8 +61,7 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
 | LTM4623 | Ultrathin 20VIN, 3A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4623](https://www.arrow.com/en/products/search?q=LTM4623&r=true)|
 | LTM4657 | 20VIN, 8A Step-Down DC/DC µModule Regulator | [Buy LTM4657](https://www.arrow.com/en/products/search?q=LTM4657&r=true)|
 | LTM4608 | 8A, Low VIN DC/DC µModule (Power Module) with Tracking, Margining, Multiphase and Frequency Synchronization | [Buy LTM4608](https://www.arrow.com/en/products/search?q=LTM4608&r=true)|
-| LTC7151S | 20V, 15A Synchronous Step-Down Silent Switcher 2 Regulator | [Buy LTM4686-1](https://www.arrow.com/en/products/search?q=LTC7151S&r=true)|
-| LTC4365 | Overvoltage, Undervoltage and Reverse Supply Protection Controller | [Buy LTC4365](https://www.arrow.com/en/products/search?q=LTC4365&r=true)|
+| LTC7151S | 20V, 15A Synchronous Step-Down Silent Switcher 2 Regulator | [Buy LTC7151S](https://www.arrow.com/en/products/search?q=LTC7151S&r=true)|
 | LTM4625 | 20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4625](https://www.arrow.com/en/products/search?q=LTM4625&r=true)|
 | LTM4643 | Ultrathin Quad μModule Regulator with Configurable 3A Output Array | [Buy LTM4643](https://www.arrow.com/en/products/search?q=LTM4643&r=true)|
 | LT8625S | 18V/8A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8625S](https://www.arrow.com/en/products/search?q=LT8625S&r=true)|
