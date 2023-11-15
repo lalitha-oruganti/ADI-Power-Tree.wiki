@@ -54,41 +54,41 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
     <th>Buy Now</th>
   </tr>
   <tr>
-    <td style="width:200px !important;">LTC4357</td>
-    <td style="width:200px;">Positive High Voltage Ideal Diode Controller</td>
-    <td style="width:200px;"><a href="https://www.arrow.com/en/products/search?q=LTC4357&r=true">Buy LTC4357</a></td>
+    <td style="width:25%;">LTC4357</td>
+    <td style="width:50%;">Positive High Voltage Ideal Diode Controller</td>
+    <td style="width:25%;"><a href="https://www.arrow.com/en/products/search?q=LTC4357&r=true">Buy LTC4357</a></td>
   </tr>
   <tr>
-    <td>LTC4359</td>
-    <td>Ideal Diode Controller with Reverse Input Protection</td>
-    <td><a href="https://www.arrow.com/en/products/search?q=LTC4359&r=true">Buy LTC4359</a></td>
+    <td style="width:25%;">LTC4359</td>
+    <td style="width:50%;">Ideal Diode Controller with Reverse Input Protection</td>
+    <td style="width:25%;"><a href="https://www.arrow.com/en/products/search?q=LTC4359&r=true">Buy LTC4359</a></td>
   </tr>
   <tr>
-    <td>LTC4365</td>
-    <td>Overvoltage, Undervoltage and Reverse Supply Protection Controller</td>
-    <td><a href="https://www.arrow.com/en/products/search?q=LTC4365&r=true">Buy LTC4365</a></td>
+    <td style="width:25%;">LTC4365</td>
+    <td style="width:50%;">Overvoltage, Undervoltage and Reverse Supply Protection Controller</td>
+    <td style="width:25%;"><a href="https://www.arrow.com/en/products/search?q=LTC4365&r=true">Buy LTC4365</a></td>
   </tr>
   <tr>
-    <td>LTC3888-1</td>
-    <td>Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management</td>
-    <td><a href="https://www.arrow.com/en/products/search?q=LTC3888-1&r=true">Buy LTC3888-1</a></td>
+    <td style="width:25%;">LTC3888-1</td>
+    <td style="width:50%;">Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management</td>
+    <td style="width:25%;"><a href="https://www.arrow.com/en/products/search?q=LTC3888-1&r=true">Buy LTC3888-1</a></td>
   </tr>
   <tr>
-    <td>LTC7051</td>
-    <td>SilentMOS Smart Power Stage in 5mm × 8mm LQFN</td>
-    <td><a href="https://www.arrow.com/en/products/search?q=LTC7051&r=true">Buy LTC7051</a></td>
+    <td style="width:25%;">LTC7051</td>
+    <td style="width:50%;">SilentMOS Smart Power Stage in 5mm × 8mm LQFN</td>
+    <td style="width:25%;"><a href="https://www.arrow.com/en/products/search?q=LTC7051&r=true">Buy LTC7051</a></td>
   </tr>
   <tr>
-    <td>LTM4678</td>
-    <td>20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator</td>
-    <td><a href="https://www.arrow.com/en/products/search?q=LTM4678&r=true">Buy LTM4678</a></td>
+    <td style="width:25%;">LTM4678</td>
+    <td style="width:50%;">20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator</td>
+    <td style="width:25%;"><a href="https://www.arrow.com/en/products/search?q=LTM4678&r=true">Buy LTM4678</a></td>
   </tr>
   <tr>
-    <td>LTM4686-1</td>
-    <td>Ultrathin Dual 10A or Single 20A μModule Regulator with Digital Power System Management</td>
-    <td><a href="https://www.arrow.com/en/products/search?q=LTM4686-1&r=true">Buy LTM4686-1</a></td>
+    <td style="width:25%;">LTM4686-1</td>
+    <td style="width:50%;">Ultrathin Dual 10A or Single 20A μModule Regulator with Digital Power System Management</td>
+    <td style="width:50%;"><a href="https://www.arrow.com/en/products/search?q=LTM4686-1&r=true">Buy LTM4686-1</a></td>
   </tr>
-  <tr>
+ <!---- <tr>
     <td>LTM4668</td>
     <td>Quad DC/DC µModule Regulator with Configurable 1.2A Output Array</td>
     <td><a href="https://www.arrow.com/en/products/search?q=LTM4668&r=true">Buy LTM4668</a></td>
@@ -167,5 +167,5 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
     <td>LTM4668A</td>
     <td>Quad DC/DC µModule Regulator with Configurable 1.2A Output Array</td>
     <td><a href="https://www.arrow.com/en/products/search?q=LTM4668A&r=true">Buy LTM4668A</a></td>
-  </tr>
+  </tr>--->
 </table>
