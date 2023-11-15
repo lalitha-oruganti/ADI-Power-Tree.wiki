@@ -49,7 +49,7 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
 ### ADI Power Products
 
 | Product | Description | Buy Now |
-|---------|-------------|---------|
+|--------------|-------------|------------|
 | LTC4357 | Positive High Voltage Ideal Diode Controller | [Buy LTC4357](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
 | LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LTC4359](https://www.arrow.com/en/products/search?q=LTC4359&r=true)|
 | LTC4365 | Overvoltage, Undervoltage and Reverse Supply Protection Controller | [Buy LTC4365](https://www.arrow.com/en/products/search?q=LTC4365&r=true)|
