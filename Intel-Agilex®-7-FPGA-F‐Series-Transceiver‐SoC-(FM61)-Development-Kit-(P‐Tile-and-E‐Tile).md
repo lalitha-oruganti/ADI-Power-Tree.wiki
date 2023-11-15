@@ -45,31 +45,127 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
 
 
 
-
 ### ADI Power Products
 
-| Product | Description | Buy Now |
-|--------------|-------------|------------|
-| LTC4357 | Positive High Voltage Ideal Diode Controller | [Buy LTC4357](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
-| LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LTC4359](https://www.arrow.com/en/products/search?q=LTC4359&r=true)|
-| LTC4365 | Overvoltage, Undervoltage and Reverse Supply Protection Controller | [Buy LTC4365](https://www.arrow.com/en/products/search?q=LTC4365&r=true)|
-| LTC3888-1 | Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management | [Buy LTC3888-1](https://www.arrow.com/en/products/search?q=LTC3888-1&r=true)|
-| LTC7051 | SilentMOS Smart Power Stage in 5mm × 8mm LQFN | [Buy LTC7051](https://www.arrow.com/en/products/search?q=LTC7051&r=true)|
-| LTM4678| 20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4678](https://www.arrow.com/en/products/search?q=LTM4678&r=true)|
-| LTM4686-1 | Ultrathin Dual 10A or Single 20A μModule Regulator with Digital Power System Management | [Buy LTM4686-1](https://www.arrow.com/en/products/search?q=LTM4686-1&r=true)|
-| LTM4668 | Quad DC/DC µModule Regulator with Configurable 1.2A Output Array | [Buy LTM4668](https://www.arrow.com/en/products/search?q=LTM4668&r=true)|
-| LTM4623 | Ultrathin 20VIN, 3A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4623](https://www.arrow.com/en/products/search?q=LTM4623&r=true)|
-| LTM4657 | 20VIN, 8A Step-Down DC/DC µModule Regulator | [Buy LTM4657](https://www.arrow.com/en/products/search?q=LTM4657&r=true)|
-| LTM4608 | 8A, Low VIN DC/DC µModule (Power Module) with Tracking, Margining, Multiphase and Frequency Synchronization | [Buy LTM4608](https://www.arrow.com/en/products/search?q=LTM4608&r=true)|
-| LTC7151S | 20V, 15A Synchronous Step-Down Silent Switcher 2 Regulator | [Buy LTC7151S](https://www.arrow.com/en/products/search?q=LTC7151S&r=true)|
-| LTM4625 | 20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4625](https://www.arrow.com/en/products/search?q=LTM4625&r=true)|
-| LTM4643 | Ultrathin Quad μModule Regulator with Configurable 3A Output Array | [Buy LTM4643](https://www.arrow.com/en/products/search?q=LTM4643&r=true)|
-| LT8625S | 18V/8A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8625S](https://www.arrow.com/en/products/search?q=LT8625S&r=true)|
-| LT8624S | 18V, 4A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8624S](https://www.arrow.com/en/products/search?q=LT8624S&r=true)|
-| LT8622S | 18V, 2A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8622S](https://www.arrow.com/en/products/search?q=LT8622S&r=true)|
-| ADP121 | 150 mA, Low Quiescent Current, CMOS Linear Regulator in 5-Lead TSOT or 4-Ball WLCSP | [Buy ADP121](https://www.arrow.com/en/products/search?q=ADP121&r=true)|
-| MAX77542 | 16VIN/16A, Quad-Phase High-Efficiency Buck Converter | [Buy MAX77542](https://www.arrow.com/en/products/search?q=MAX77542&r=true)|
-| LTM4700 | Dual 50A or Single 100A µModule Regulator with Digital Power System Management | [Buy LTM4700](https://www.arrow.com/en/products/search?q=LTM4700&r=true)|
-| LTM4702 | 16VIN, 8A Ultralow Noise Silent Switcher μModule Regulator | [Buy LTM4702](https://www.arrow.com/en/products/search?q=LTM4702&r=true)|
-| LLTM4705 | 20VIN, Dual 5A or Single 10A Step-Down DC/DC μModule Regulator | [Buy LTM4705](https://www.arrow.com/en/products/search?q=LTM4705&r=true)|
-| LTM4668A | Quad DC/DC µModule Regulator with Configurable 1.2A Output Array | [Buy LTM4668A](https://www.arrow.com/en/products/search?q=LTM4668A&r=true)|
+<table>
+  <tr>
+    <th>Product</th>
+    <th>Description</th>
+    <th>Buy Now</th>
+  </tr>
+  <tr>
+    <td style="width:200px !important;">LTC4357</td>
+    <td style="width:200px;">Positive High Voltage Ideal Diode Controller</td>
+    <td style="width:200px;"><a href="https://www.arrow.com/en/products/search?q=LTC4357&r=true">Buy LTC4357</a></td>
+  </tr>
+  <tr>
+    <td>LTC4359</td>
+    <td>Ideal Diode Controller with Reverse Input Protection</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTC4359&r=true">Buy LTC4359</a></td>
+  </tr>
+  <tr>
+    <td>LTC4365</td>
+    <td>Overvoltage, Undervoltage and Reverse Supply Protection Controller</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTC4365&r=true">Buy LTC4365</a></td>
+  </tr>
+  <tr>
+    <td>LTC3888-1</td>
+    <td>Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTC3888-1&r=true">Buy LTC3888-1</a></td>
+  </tr>
+  <tr>
+    <td>LTC7051</td>
+    <td>SilentMOS Smart Power Stage in 5mm × 8mm LQFN</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTC7051&r=true">Buy LTC7051</a></td>
+  </tr>
+  <tr>
+    <td>LTM4678</td>
+    <td>20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4678&r=true">Buy LTM4678</a></td>
+  </tr>
+  <tr>
+    <td>LTM4686-1</td>
+    <td>Ultrathin Dual 10A or Single 20A μModule Regulator with Digital Power System Management</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4686-1&r=true">Buy LTM4686-1</a></td>
+  </tr>
+  <tr>
+    <td>LTM4668</td>
+    <td>Quad DC/DC µModule Regulator with Configurable 1.2A Output Array</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4668&r=true">Buy LTM4668</a></td>
+  </tr>
+  <tr>
+    <td>LTM4623</td>
+    <td>Ultrathin 20VIN, 3A Step-Down DC/DC μModule (Power Module) Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4623&r=true">Buy LTM4623</a></td>
+  </tr>
+  <tr>
+    <td>LTM4657</td>
+    <td>20VIN, 8A Step-Down DC/DC µModule Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4657&r=true">Buy LTM4657</a></td>
+  </tr>
+  <tr>
+    <td>LTM4608</td>
+    <td>8A, Low VIN DC/DC µModule (Power Module) with Tracking, Margining, Multiphase and Frequency Synchronization</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4608&r=true">Buy LTM4608</a></td>
+  </tr>
+  <tr>
+    <td>LTC7151S</td>
+    <td>20V, 15A Synchronous Step-Down Silent Switcher 2 Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTC7151S&r=true">Buy LTC7151S</a></td>
+  </tr>
+  <tr>
+    <td>LTM4625</td>
+    <td>20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4625&r=true">Buy LTM4625</a></td>
+  </tr>
+  <tr>
+    <td>LTM4643</td>
+    <td>Ultrathin Quad μModule Regulator with Configurable 3A Output Array</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4643&r=true">Buy LTM4643</a></td>
+  </tr>
+  <tr>
+    <td>LT8625S</td>
+    <td>18V/8A Step-Down Silent Switcher 3 with Ultralow Noise Reference</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LT8625S&r=true">Buy LT8625S</a></td>
+  </tr>
+  <tr>
+    <td>LT8624S</td>
+    <td>18V, 4A Step-Down Silent Switcher 3 with Ultralow Noise Reference</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LT8624S&r=true">Buy LT8624S</a></td>
+  </tr>
+  <tr>
+    <td>LT8622S</td>
+    <td>18V, 2A Step-Down Silent Switcher 3 with Ultralow Noise Reference</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LT8622S&r=true">Buy LT8622S</a></td>
+  </tr>
+  <tr>
+    <td>ADP121</td>
+    <td>150 mA, Low Quiescent Current, CMOS Linear Regulator in 5-Lead TSOT or 4-Ball WLCSP</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=ADP121&r=true">Buy ADP121</a></td>
+  </tr>
+  <tr>
+    <td>MAX77542</td>
+    <td>16VIN/16A, Quad-Phase High-Efficiency Buck Converter</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=MAX77542&r=true">Buy MAX77542</a></td>
+  </tr>
+  <tr>
+    <td>LTM4700</td>
+    <td>Dual 50A or Single 100A µModule Regulator with Digital Power System Management</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4700&r=true">Buy LTM4700</a></td>
+  </tr>
+  <tr>
+    <td>LTM4702</td>
+    <td>16VIN, 8A Ultralow Noise Silent Switcher μModule Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4702&r=true">Buy LTM4702</a></td>
+  </tr>
+  <tr>
+    <td>LTM4705</td>
+    <td>20VIN, Dual 5A or Single 10A Step-Down DC/DC μModule Regulator</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4705&r=true">Buy LTM4705</a></td>
+  </tr>
+  <tr>
+    <td>LTM4668A</td>
+    <td>Quad DC/DC µModule Regulator with Configurable 1.2A Output Array</td>
+    <td><a href="https://www.arrow.com/en/products/search?q=LTM4668A&r=true">Buy LTM4668A</a></td>
+  </tr>
+</table>
