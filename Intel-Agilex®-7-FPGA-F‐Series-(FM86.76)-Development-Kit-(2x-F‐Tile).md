@@ -41,9 +41,9 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| MAX16545b | Integrated Protection IC on 12V Bus with an Integrated MOSFET, <br>Lossless Current Sensing, and PMBus Interface | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true)|
+| MAX16545b | Integrated Protection IC on 12V Bus with an Integrated MOSFET, <br>Lossless Current Sensing, and PMBus Interface | [Buy MAX16545b](https://www.arrow.com/en/products/search?q=max16545b&r=true)|
 | LTC4357 | Positive High Voltage Ideal Diode Controller | [Buy LTC4357](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
-| LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LT3080-1](https://www.arrow.com/en/products/search?q=LTC4357&r=true)|
+| LTC4359 | Ideal Diode Controller with Reverse Input Protection | [Buy LTC4359](https://www.arrow.com/en/products/search?q=LTC4359&r=true)|
 | LTC3888 | Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management | [Buy LTC3888](https://www.arrow.com/en/products/search?q=LTC3888&r=true)|
 | LTC7132 | 25A, Dual PolyPhase Regulator with Digital Power System Management | [Buy LTC7132](https://www.arrow.com/en/products/search?q=LTC7132&r=true)|
 | LTC7051 | SilentMOS Smart Power Stage in 5mm × 8mm LQFN | [Buy LTC7051](https://www.arrow.com/en/products/search?q=LTC7051&r=true)|
@@ -51,5 +51,5 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 | LTM4620 | Dual 13A or Single 26A DC/DC µModule (Power Module) Regulator | [Buy LTM4620](https://www.arrow.com/en/products/search?q=LTM4620&r=true)|
 | LTM4681 | Quad 31.25A or Single 125A μModule Regulator with Digital Power System Management | [Buy LTM4681](https://www.arrow.com/en/products/search?q=LTM4681&r=true)|
 | LTM4647 | 30A DC/DC Step-Down μModule Regulator | [Buy LTM4647](https://www.arrow.com/en/products/search?q=LTM4647&r=true)|
-| ADP171 | 300 mA, Low Quiescent Current, adjustable output, CMOS Linear Regulator | [Buy ADP171](https://www.arrow.com/en/products/search?q=ADP171&r=true)|
+| ADP171 | 300mA, Low Quiescent Current, adjustable output, CMOS Linear Regulator | [Buy ADP171](https://www.arrow.com/en/products/search?q=ADP171&r=true)|
 | LTM4686 | Ultrathin Dual 10A or Single 20A μModule Regulator with <br>Digital Power System Management | [Buy LTM4686](https://www.arrow.com/en/products/search?q=LTM4686&r=true)|
