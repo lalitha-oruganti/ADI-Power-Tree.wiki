@@ -47,7 +47,7 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 | LTC3888 | Dual Loop 8-Phase Step-Down DC/DC Controller with Digital Power System Management | [Buy LTC3888](https://www.arrow.com/en/products/search?q=LTC3888&r=true)|
 | LTC7132 | 25A, Dual PolyPhase Regulator with Digital Power System Management | [Buy LTC7132](https://www.arrow.com/en/products/search?q=LTC7132&r=true)|
 | LTC7051 | SilentMOS Smart Power Stage in 5mm × 8mm LQFN | [Buy LTC7051](https://www.arrow.com/en/products/search?q=LTC7051&r=true)|
-| LTM4625 | 20VIN, 5A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4625](https://www.arrow.com/en/products/search?q=LTM4625&r=true)|
+| LTM4625 | 20V<sub>IN</sub>, 5A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4625](https://www.arrow.com/en/products/search?q=LTM4625&r=true)|
 | LTM4620 | Dual 13A or Single 26A DC/DC µModule (Power Module) Regulator | [Buy LTM4620](https://www.arrow.com/en/products/search?q=LTM4620&r=true)|
 | LTM4681 | Quad 31.25A or Single 125A μModule Regulator with Digital Power System Management | [Buy LTM4681](https://www.arrow.com/en/products/search?q=LTM4681&r=true)|
 | LTM4647 | 30A DC/DC Step-Down μModule Regulator | [Buy LTM4647](https://www.arrow.com/en/products/search?q=LTM4647&r=true)|
