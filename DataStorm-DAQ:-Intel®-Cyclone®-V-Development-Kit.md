@@ -31,7 +31,7 @@ The DataStorm DAQ is an Intel® Cyclone® V development kit designed for quick p
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTM4638 | 20VIN, 15A Step-Down DC/DC µModule Regulator | https://www.arrow.com/en/products/search?q=LTM4638&r=true |
-| ADP171 | 300 mA, Low Quiescent Current, adjustable output, CMOS Linear Regulator | https://www.arrow.com/en/products/search?q=ADP171&r=true |
-| LTC3618 | Dual 4MHz, ±3A Synchronous Buck Converter for DDR Termination | https://www.arrow.com/en/products/search?q=LTC3618&r=true |
+| LTM4638 | 20VIN, 15A Step-Down DC/DC µModule Regulator | [Buy LTM4638](https://www.arrow.com/en/products/search?q=LTM4638&r=true) |
+| ADP171 | 300 mA, Low Quiescent Current, adjustable output, CMOS Linear Regulator | [Buy ADP171](https://www.arrow.com/en/products/search?q=ADP171&r=true) |
+| LTC3618 | Dual 4MHz, ±3A Synchronous Buck Converter for DDR Termination | [Buy LTC3618](https://www.arrow.com/en/products/search?q=LTC3618&r=true) |
 
