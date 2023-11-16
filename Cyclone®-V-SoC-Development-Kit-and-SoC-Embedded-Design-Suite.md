@@ -13,9 +13,9 @@ The Cyclone® V SoC development kit offers a quick and simple approach to develo
 
 
 
-
+<br><br>
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Cyclone_V_SoC_Development.png" alt-text="Cyclone® V SoC Development Kit">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Cyclone_V_SoC_Development.png" alt-text="Cyclone® V SoC Development Kit" width="450">
 </p>
 
 <p align="center"><strong>Cyclone® V SoC Development Kit and SoC Embedded Design Suite</strong></p>
@@ -23,7 +23,7 @@ The Cyclone® V SoC development kit offers a quick and simple approach to develo
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%C2%AE%20Cyclone%C2%AE%20V%20SoC%20Development%20Kit%20and%20SoC%20Embedded%20Design%20Suite%20Block%20diagram%20-%204.jpg" alt-text="Cyclone® V SoC Development Kit block diagram" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%C2%AE%20Cyclone%C2%AE%20V%20SoC%20Development%20Kit%20and%20SoC%20Embedded%20Design%20Suite%20Block%20diagram%20-%204.jpg" alt-text="Cyclone® V SoC Development Kit block diagram" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Cyclone® V SoC Development Kit and SoC Embedded Design Suite</strong></p>
 <br><br>
