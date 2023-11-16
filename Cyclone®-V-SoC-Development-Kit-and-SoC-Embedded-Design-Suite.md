@@ -32,9 +32,9 @@ The Cyclone® V SoC development kit offers a quick and simple approach to develo
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTC3605 | 15V, 5A Synchronous Step-Down Regulator | https://www.arrow.com/en/products/search?q=LTC3605&r=true |
-| LT3022 | 1A, 0.9V to 10V, Very Low Dropout Linear Regulator | https://www.arrow.com/en/products/search?q=LTC3022&r=true |
-| LT3509 | Dual 36V, 700mA Step-Down Regulator | https://www.arrow.com/en/products/search?q=LT3509&r=true |
-| LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | https://www.arrow.com/en/products/search?q=LTC3855&r=true |
-| LTC3613 | 24V, 15A Monolithic Step-Down Regulator with Differential Output Sensing | https://www.arrow.com/en/products/search?cat=&q=LTC3613&r=true |
+| LTC3605 | 15V, 5A Synchronous Step-Down Regulator | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true) |
+| LT3022 | 1A, 0.9V to 10V, Very Low Dropout Linear Regulator | [Buy LT3022](https://www.arrow.com/en/products/search?q=LTC3022&r=true) |
+| LT3509 | Dual 36V, 700mA Step-Down Regulator | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LT3509&r=true) |
+| LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | [Buy LTC3855](https://www.arrow.com/en/products/search?q=LTC3855&r=true) |
+| LTC3613 | 24V, 15A Monolithic Step-Down Regulator with Differential Output Sensing | [Buy LTC3613](https://www.arrow.com/en/products/search?cat=&q=LTC3613&r=true) |
 
