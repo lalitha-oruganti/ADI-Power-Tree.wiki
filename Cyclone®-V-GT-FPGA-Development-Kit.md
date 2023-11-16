@@ -34,12 +34,12 @@ to develop low-cost and low-power FPGA system-level designs and achieve rapid re
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTC3613 | 24 V, 15 A Monolithic Step-Down Regulator with Differential Output Sensing | [Buy LTC3613](https://www.arrow.com/en/products/search?q=LTC3613&r=true) |
-| LTC3605 | 15 V, 5 A Synchronous Step-Down Regulator | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true) |
-| LTC3608 | 18 V, 8 A Monolithic Synchronous Step-Down DC/DC Converter | [Buy LTC3608](https://www.arrow.com/en/products/search?q=LTC3608&r=true) |
-| LT3022 | 1 A, 0.9 V to 10 V, Very Low Dropout Linear Regulator | [Buy LT3022](https://www.arrow.com/en/products/search?q=LTC3022&r=true) |
-| LT3085 | Adjustable 500 mA Single Resistor Low Dropout Regulator | [Buy LT3085](https://www.arrow.com/en/products/search?q=LT3085&r=true) |
-| LT3009 | 3 µA I<sub>Q</sub>, 20 mA Low Dropout Linear Regulators | [Buy LT3009](https://www.arrow.com/en/products/search?q=LT3009&r=true) |
-| LTC3025-1 | 500 mA Micropower VLDO Linear Regulators | [Buy LTC3025-1](https://www.arrow.com/en/products/search?q=LTC3025-1&r=true) |
+| LTC3613 | 24V, 15A Monolithic Step-Down Regulator with Differential Output Sensing | [Buy LTC3613](https://www.arrow.com/en/products/search?q=LTC3613&r=true) |
+| LTC3605 | 15V, 5A Synchronous Step-Down Regulator | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true) |
+| LTC3608 | 18V, 8A Monolithic Synchronous Step-Down DC/DC Converter | [Buy LTC3608](https://www.arrow.com/en/products/search?q=LTC3608&r=true) |
+| LT3022 | 1A, 0.9V to 10V, Very Low Dropout Linear Regulator | [Buy LT3022](https://www.arrow.com/en/products/search?q=LTC3022&r=true) |
+| LT3085 | Adjustable 500mA Single Resistor Low Dropout Regulator | [Buy LT3085](https://www.arrow.com/en/products/search?q=LT3085&r=true) |
+| LT3009 | 3µA I<sub>Q</sub>, 20mA Low Dropout Linear Regulators | [Buy LT3009](https://www.arrow.com/en/products/search?q=LT3009&r=true) |
+| LTC3025-1 | 500mA Micropower VLDO Linear Regulators | [Buy LTC3025-1](https://www.arrow.com/en/products/search?q=LTC3025-1&r=true) |
 | LTC3855 | Dual, Multiphase Synchronous DC/DC Controller with Differential Remote Sense | [Buy LTC3855](https://www.arrow.com/en/products/search?q=LTC3855&r=true) |
 
