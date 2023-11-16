@@ -10,7 +10,7 @@ Cyclone® V E development kit offers a comprehensive general-purpose development
 * Multiple banks of DDR3 and LPDDR2 memory
 * LCD character display, LEDs, user switches, USB, and RJ-45 connectors
 
-
+<br><br>
 
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Cyclone_V_E_Development_Kit.png" alt-text="Cyclone® V E Development Kit" width="450px">
@@ -21,7 +21,7 @@ Cyclone® V E development kit offers a comprehensive general-purpose development
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%20Cyclone%20V%20E%20Development%20Kit%20Block%20diagram-2.jpg" alt-text="Cyclone® V E Development Kit block diagram" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%20Cyclone%20V%20E%20Development%20Kit%20Block%20diagram-2.jpg" alt-text="Cyclone® V E Development Kit block diagram" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Cyclone® V E Development Kit</strong></p>
 <br><br>
