@@ -68,7 +68,7 @@ The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototypi
 | LT8625S | 18V/8A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8625S](https://www.arrow.com/en/products/search?q=LT8625S&r=true)|
 | LT8624S | 18V, 4A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8624S](https://www.arrow.com/en/products/search?q=LT8624S&r=true)|
 | LT8622S | 18V, 2A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8622S](https://www.arrow.com/en/products/search?q=LT8622S&r=true)|
-| ADP121 | 150 mA, Low Quiescent Current, CMOS Linear Regulator in <br>5-Lead TSOT or 4-Ball WLCSP | [Buy ADP121](https://www.arrow.com/en/products/search?q=ADP121&r=true)|
+| ADP121 | 150mA, Low Quiescent Current, CMOS Linear Regulator in <br>5-Lead TSOT or 4-Ball WLCSP | [Buy ADP121](https://www.arrow.com/en/products/search?q=ADP121&r=true)|
 | MAX77542 | 16V<sub>IN</sub>/16A, Quad-Phase High-Efficiency Buck Converter | [Buy MAX77542](https://www.arrow.com/en/products/search?q=MAX77542&r=true)|
 | LTM4700 | Dual 50A or Single 100A µModule Regulator with <br>Digital Power System Management | [Buy LTM4700](https://www.arrow.com/en/products/search?q=LTM4700&r=true)|
 | LTM4702 | 16V<sub>IN</sub>, 8A Ultralow Noise Silent Switcher μModule Regulator | [Buy LTM4702](https://www.arrow.com/en/products/search?q=LTM4702&r=true)|
@@ -78,7 +78,7 @@ The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototypi
 | LT3042 | 20V, 200mA, Ultralow Noise, Ultrahigh PSRR RF Linear Regulator | [Buy LT3042](https://www.arrow.com/en/products/search?q=LT3042&r=true) |
 | LTM4622 | Dual Ultrathin 2.5A or Single 5A Step-Down DC/DC μModule Regulator | [Buy LTM4622](https://www.arrow.com/en/products/search?q=LTM4622&r=true) |
 | MAX15053 | High-Efficiency, 2A, Current-Mode Synchronous, Step-Down Switching Regulator | [Buy MAX15053](https://www.arrow.com/en/products/search?q=MAX15053&r=true) |
-| ADP1752 | 800mA Low-V<sub>in</sub> LDO Regulator | [Buy ADP1752](https://www.arrow.com/en/products/search?q=ADP1752&r=true) |
+| ADP1752 | 800mA Low-V<sub>IN</sub> LDO Regulator | [Buy ADP1752](https://www.arrow.com/en/products/search?q=ADP1752&r=true) |
 | MAX20830 | 30 A, 2 MHz, 2.7 V to 16 V Step-Down Switching Regulator | [Buy MAX20830](https://www.arrow.com/en/products/search?q=MAX20830&r=true) |
 | LTC7150S | 20V, 20A Synchronous Step-Down Regulator | [Buy LTC7150S](https://www.arrow.com/en/products/search?q=LTC7150S&r=true) |
 | LT8625SP-1 | 18V/8A Step-Down Silent Switcher 3 with Ultralow Noise Reference | [Buy LT8625SP-1](https://www.arrow.com/en/products/search?q=LT8625SP-1&r=true) |
@@ -95,4 +95,4 @@ The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototypi
 | LTM8060 | Quad 40V<sub>IN</sub>, Silent Switcher μModule Regulator with <br>Configurable 3A Output Array | [Buy LTM8060](https://www.arrow.com/en/products/search?q=LTM8060&r=true) |
 | LTM4628 | Dual 8A or Single 16A DC/DC μModule (Power Module) Regulator | [Buy LTM4628](https://www.arrow.com/en/products/search?q=LTM4628&r=true) |
 | LTM8031 | Ultralow Noise EMC 36V, 1A DC/DC μModule (Power Module) Regulator | [Buy LTM8031](https://www.arrow.com/en/products/search?q=LTM8031&r=true) |
-| ADP1752 | 800mA Low-V<sub>in</sub> LDO Regulator | [Buy ADP1752](https://www.arrow.com/en/products/search?q=ADP1752&r=true) |
+| ADP1752 | 800mA Low-V<sub>IN</sub> LDO Regulator | [Buy ADP1752](https://www.arrow.com/en/products/search?q=ADP1752&r=true) |
