@@ -17,7 +17,7 @@ The Terasic DE10-Nano development kit, featuring an Cyclone® V SoC FPGA, is a r
 
 
 
-
+<br><br>
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Terasic%20DE10-Nano%20Kit.PNG" alt-text="Terasic DE10-Nano Kit" width="450">
 </p>
@@ -27,7 +27,7 @@ The Terasic DE10-Nano development kit, featuring an Cyclone® V SoC FPGA, is a r
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Terasic%20DE10-Nano%20Kit%20Block%20diagram-8.jpg" alt-text="Power Tree for the Terasic DE10-Nano Kit" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Terasic%20DE10-Nano%20Kit%20Block%20diagram-8.jpg" alt-text="Power Tree for the Terasic DE10-Nano Kit" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Terasic DE10-Nano Kit</strong></p>
 <br><br>
