@@ -12,10 +12,10 @@ The Cyclone® V Starter Kit presents a robust hardware design platform built aro
 * Six 3.125G transceivers
 * Quad-serial configuration device – EPCQ256 on FPGA Power Tree for the Terasic C5G Cyclone® V GX Starter Kit 12V@2A
 
-
+<br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Terasic%20C5G%20Cyclone%20V%20GX%20Starter%20Kit.jpg" alt-text="Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="650">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Terasic%20C5G%20Cyclone%20V%20GX%20Starter%20Kit.jpg" alt-text="Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="580">
 </p>
 
 <p align="center"><strong>Terasic C5G Cyclone® V GX Starter Kit</strong></p>
@@ -23,7 +23,7 @@ The Cyclone® V Starter Kit presents a robust hardware design platform built aro
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Terasic%20C5G%20Cyclone%20V%20GX%20Starter%20Kit%20Block%20diagram-9.jpg" alt-text="Power Tree for the Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="800">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Terasic%20C5G%20Cyclone%20V%20GX%20Starter%20Kit%20Block%20diagram-9.jpg" alt-text="Power Tree for the Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Terasic C5G Cyclone® V GX Starter Kit</strong></p>
 <br><br>
