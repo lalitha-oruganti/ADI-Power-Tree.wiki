@@ -10,7 +10,7 @@ The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based up
 * 1,638 Kbit M9K Memory
 * 5,888 Kbits user flash memory
 * 144 18 × 18 Multiplier
-
+<br><br>
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/MAX10-removebg-preview.png" alt-text="MAX 10 NEEK Board Image" width="450">
 </p>
