@@ -11,9 +11,9 @@ The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for 
 * 128Mbit 8-bit width HyperRAM memory
 * 100 MBs throughput @ only 400 LE's and 12 I/O
 
-
+<br><br>
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Evaluation%20Kit.png" alt-text="10 LP FPGA Board Image">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Intel%C2%AE%20Cyclone%C2%AE%2010%20LP%20FPGA%20Evaluation%20Kit.png" alt-text="10 LP FPGA Board Image" width="450">
 </p>
 
 <p align="center"><strong>Intel® Cyclone® 10 LP FPGA Evaluation Kit</strong></p>
@@ -30,5 +30,5 @@ The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for 
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTC3374A | High Accuracy 8-Channel Parallelable 1A Buck DC/DCs | https://www.arrow.com/en/products/search?q=ltc3374a&r=true |
+| LTC3374A | High Accuracy 8-Channel Parallelable 1A Buck DC/DCs | [Buy LTC3374A](https://www.arrow.com/en/products/search?q=ltc3374a&r=true) |
 
