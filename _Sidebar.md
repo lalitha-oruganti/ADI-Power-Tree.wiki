@@ -1,6 +1,6 @@
 ### [Home](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki)
 
-### [Validated Power Trees for Intel® FPGAs and SoC](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit)
+### [Validated Power Trees for Intel® FPGAs and SoCs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit)
 * [MAX 10 NEEK Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit)
 * [Cyclone® 10 LP FPGA Evaluation Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel%C2%AE-Cyclone%C2%AE-10-LP-FPGA-Evaluation-Kit)
 * [Cyclone® V E Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Cyclone%C2%AE-V-E-Development-Kit)
