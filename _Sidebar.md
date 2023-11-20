@@ -1,12 +1,12 @@
 ### [Home](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki)
 
-### [Intel®](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit)
+### [Validated Power Trees for Intel® FPGAs and SoC](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit)
 * [MAX 10 NEEK Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit)
-* [Intel® Cyclone® 10 LP FPGA Evaluation Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel%C2%AE-Cyclone%C2%AE-10-LP-FPGA-Evaluation-Kit)
+* [Cyclone® 10 LP FPGA Evaluation Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel%C2%AE-Cyclone%C2%AE-10-LP-FPGA-Evaluation-Kit)
 * [Cyclone® V E Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Cyclone%C2%AE-V-E-Development-Kit)
 * [Cyclone® V GT FPGA Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Cyclone%C2%AE-V-GT-FPGA-Development-Kit)
 * [Cyclone® V SoC Development Kit and SoC Embedded Design Suite](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Cyclone%C2%AE-V-SoC-Development-Kit-and-SoC-Embedded-Design-Suite)
-* [DataStorm DAQ: Intel® Cyclone® V Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/DataStorm-DAQ:-Intel%C2%AE-Cyclone%C2%AE-V-Development-Kit)
+* [Cyclone® V Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/DataStorm-DAQ:-Intel%C2%AE-Cyclone%C2%AE-V-Development-Kit)
 * [Terasic DE1-SoC Development Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Terasic-DE1%E2%80%90SoC-Development-Kit)
 * [Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Terasic-DE0%E2%80%90Nano%E2%80%90SoC-Kit-Atlas%E2%80%90SoC-Kit)
 * [Terasic DE10-Nano Kit](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Terasic-DE10%E2%80%90Nano-Kit)
@@ -15,8 +15,8 @@
 * [Intel Agilex® 7 FPGA F-Series Transceiver-SoC (FM61) Development Kit (P-Tile and E-Tile)](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel-Agilex%C2%AE-7-FPGA-F%E2%80%90Series-Transceiver%E2%80%90SoC-(FM61)-Development-Kit-(P%E2%80%90Tile-and-E%E2%80%90Tile))
 * [Intel Agilex® 7 FPGA I-Series (FM85) Development Kit (2x R-Tile and 1x F-Tile)](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel-Agilex%C2%AE-7-FPGA-I%E2%80%90Series-(FM85)-Development-Kit-(2x-R%E2%80%90Tile-and-1x-F%E2%80%90Tile))
 
-### [Lattice](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
+### [Validated Power Trees for Lattice FPGAs and SoCs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
 * [Lattice Avant-E Evaluation Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
 
-### [NVIDIA](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
-* [JetCarrier96 Carrier Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
+### [Validated Power Trees for NVIDIA FPGAs and SoCs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
+* [NVIDIA® Jetson™ JetCarrier96 Carrier Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
