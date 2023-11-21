@@ -24,14 +24,14 @@ The Intel Agilex® 7 FPGA F-Series Transceiver-SoC development kit offers a comp
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Agilex%207%20F-Series%20FM61_PCIe_Actual.jpg" alt-text="Actual Power Tree for the Intel Agilex® 7 FPGA F-Series Transceiver-SoC (FM61) Development Kit" width="1200">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Actual-Power-Tree-for-the-Intel-Agilex%C2%AE-7-FPGA-F-Series-Transceiver-SoC-(FM61)-Development-Kit-(P-Tile-and-E-Tile)_New.png" alt-text="Actual Power Tree for the Intel Agilex® 7 FPGA F-Series Transceiver-SoC (FM61) Development Kit" width="1200">
 </p>
 <p align="center"><strong>Actual Power Tree for the Intel Agilex® 7 FPGA F-Series Transceiver-SoC (FM61) Development Kit (P-Tile and E-Tile)</strong></p>
 <br><br>
 
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Agilex%207%20F-Series%20FM61_PCIe_Discrete_Recommendation.jpg" alt-text="Pcle Discrete Power Tree for the Intel Agilex® 7 FPGA F-Series" width="1200">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Pcle-Module-Power-Tree-for-the-Intel-Agilex%C2%AE-7-FPGA-F-Series-Transceiver-SoC-(FM61)-Development-Kit-(P-Tile-and-E-Tile)_New.png" alt-text="Pcle Discrete Power Tree for the Intel Agilex® 7 FPGA F-Series" width="1200">
 </p>
 <p align="center"><strong>Pcle Discrete Power Tree for the Intel Agilex® 7 FPGA F-Series Transceiver-SoC (FM61) Development Kit (P-Tile and E-Tile)</strong></p>
 <br><br>
