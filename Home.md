@@ -15,7 +15,7 @@ Analog Devices' power management ICs and modules offer several benefits for mana
 * **Comprehensive Design Support:** Simulation tools, evaluation boards, and technical documentation, simplify the power management design process
 <br><br>
 
-## Validated Power Trees for Intel, Lattice, and NVIDIA FPGAs, SoCS, and GPUs
+## Validated Power Trees for Intel®, Lattice, and NVIDIA FPGAs, SoCS, and GPUs
 
 <br>
 
