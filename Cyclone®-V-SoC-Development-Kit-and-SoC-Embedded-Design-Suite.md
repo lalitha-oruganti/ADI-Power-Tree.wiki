@@ -5,7 +5,7 @@ The Cyclone® V SoC development kit offers a quick and simple approach to develo
 ### Features
 
 * Processor and FPGA prototyping and power measurement
-* PCI Express® (PCIe®) x4 lane with ~1,000MBps transfer rate (endpoint or root port)
+* PCI Express® (PCIe) x4 lane with ~1,000MBps transfer rate (endpoint or root port)
 * Cyclone® V SX SoC—5CSXFC6D6F31C6N (SoC)
 * MAX® V CPLD—5M2210ZF256C4N (system controller)
 * MAX® II CPLD—EPM570GF100 (embedded USB-Blaster II cable)
@@ -23,7 +23,7 @@ The Cyclone® V SoC development kit offers a quick and simple approach to develo
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%C2%AE%20Cyclone%C2%AE%20V%20SoC%20Development%20Kit%20and%20SoC%20Embedded%20Design%20Suite%20Block%20diagram%20-%204.jpg" alt-text="Cyclone® V SoC Development Kit block diagram" width="700">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Cyclone%C2%AE-V-SoC-Development-Kit-and-SoC-Embedded-Design-Suite_New.png" alt-text="Cyclone® V SoC Development Kit block diagram" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Cyclone® V SoC Development Kit and SoC Embedded Design Suite</strong></p>
 <br><br>
