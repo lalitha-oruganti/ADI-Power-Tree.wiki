@@ -27,7 +27,7 @@ to develop low-cost and low-power FPGA system-level designs and achieve rapid re
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Altera%20Cyclone%20V%20GT%20FPGA%20Development%20Kit%20Block%20diagram%20-%203.jpg" alt-text="Cyclone® V GT FPGA Development Kit block diagram" width="700">
 </p>
-<p align="center"><strong>Power Tree for the Cyclone® V E Development Kit</strong></p>
+<p align="center"><strong>Power Tree for the Cyclone® V GT FPGA Development Kit</strong></p>
 <br><br>
 
 ### ADI Power Products
