@@ -1,6 +1,6 @@
 # MAX 10 NEEK Development Kit
 
-The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based upon the MAX 10 family of Intel FPGAs. It offers a comprehensive design environment with everything embedded developers need to create a processing- based system. 
+The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based upon the MAX 10 family of Intel® FPGAs. It offers a comprehensive design environment with everything embedded developers need to create a processing- based system. 
 
 ### Features
 
