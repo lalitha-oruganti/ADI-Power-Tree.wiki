@@ -22,7 +22,7 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Intel%C2%AE%20Agilex%E2%84%A2%20F-Series%20FPGA%20Development%20Kit%20Block%20diagram-10.jpg" alt-text="Power Tree Intel Agilex® 7 FPGA F-Series (FM86.76) Development Kit" width="700">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Actual-Power-Tree-for-the-Intel-Agilex%C2%AE-7-FPGA-F-Series-(FM86.76)-Development-Kit-(2x-F-Tile)_New.png" alt-text="Power Tree Intel Agilex® 7 FPGA F-Series (FM86.76) Development Kit" width="700">
 </p>
 <p align="center"><strong>Actual Power Tree for the Intel Agilex® 7 FPGA F-Series (FM86.76) Development Kit (2x F-Tile)</strong></p>
 <br><br>
