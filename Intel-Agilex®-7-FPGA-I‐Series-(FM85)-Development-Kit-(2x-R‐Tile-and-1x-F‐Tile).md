@@ -56,7 +56,7 @@ The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototypi
 | LTC4365 | Overvoltage, Undervoltage and Reverse Supply Protection Controller | [Buy LTC4365](https://www.arrow.com/en/products/search?q=LTC4365&r=true)|
 | LTC3888-1 | Dual Loop 8-Phase Step-Down DC/DC Controller with <br>Digital Power System Management | [Buy LTC3888-1](https://www.arrow.com/en/products/search?q=LTC3888-1&r=true)|
 | LTC7051 | SilentMOS Smart Power Stage in 5mm × 8mm LQFN | [Buy LTC7051](https://www.arrow.com/en/products/search?q=LTC7051&r=true)|
-| LTM4678| 20V<sub>IN</sub>, 5A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4678](https://www.arrow.com/en/products/search?q=LTM4678&r=true)|
+| LTM4678| Dual 25A or Single 50A µModule Regulator with Digital Power System Management | [Buy LTM4678](https://www.arrow.com/en/products/search?q=LTM4678&r=true)|
 | LTM4686-1 | Ultrathin Dual 10A or Single 20A μModule Regulator with <br>Digital Power System Management | [Buy LTM4686-1](https://www.arrow.com/en/products/search?q=LTM4686-1&r=true)|
 | LTM4668 | Quad DC/DC µModule Regulator with Configurable 1.2A Output Array | [Buy LTM4668](https://www.arrow.com/en/products/search?q=LTM4668&r=true)|
 | LTM4623 | Ultrathin 20V<sub>IN</sub>, 3A Step-Down DC/DC μModule (Power Module) Regulator | [Buy LTM4623](https://www.arrow.com/en/products/search?q=LTM4623&r=true)|
