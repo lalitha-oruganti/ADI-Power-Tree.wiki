@@ -1,6 +1,6 @@
 # Cyclone® V SoC Development Kit and SoC Embedded Design Suite
 
-The Cyclone® V SoC development kit offers a quick and simple approach to develop custom ARM® processor-based SOC designs accompanied by Intel low power, low-cost Cyclone® V FPGA fabric.
+The Cyclone® V SoC development kit offers a quick and simple approach to develop custom ARM® processor-based SoC designs accompanied by Intel® low power, low-cost Cyclone® V FPGA fabric.
 
 ### Features
 
