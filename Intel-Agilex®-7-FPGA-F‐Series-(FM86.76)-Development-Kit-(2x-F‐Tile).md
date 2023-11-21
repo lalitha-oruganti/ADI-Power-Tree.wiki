@@ -4,8 +4,7 @@ The Intel Agilex® 7 FPGA development kit provides a hardware development platfo
 
 ### Features
 
-* DK-DEV-AGF027F1ES and DK-DEV-AGF023FA : Intel Agilex® 7
-* FPGA F-series development boards mounted with Intel Agilex® 7 FPGA F-Series, (AGFB027) and (AGFD023) devices in 2340A BGA package (2x F-Tile)
+* DK-DEV-AGF027F1ES and DK-DEV-AGF023FA: Intel Agilex® 7 FPGA F-series development boards mounted with Intel Agilex® 7 FPGA F-Series, (AGFB027) and (AGFD023) devices in 2340A BGA package (2x F-Tile)
 * 1x PCIe 4.0 x16 golden finger connected to P-Tile transceivers
 * 3x DDR4 DIMMs sockets supporting 72-bits DDR4/DDR-T module in FPGA fabric interface
 * 1x DDR4 DIMM socket supporting 72-bits DDR4 module for HPS memory interface
