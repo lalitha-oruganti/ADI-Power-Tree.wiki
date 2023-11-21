@@ -13,7 +13,7 @@ Cyclone® V E development kit offers a comprehensive general-purpose development
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/Cyclone_V_E_Development_Kit.png" alt-text="Cyclone® V E Development Kit" width="450px">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/cyclone-v-e-revb-web.png.rendition.intel.web.720.405.png" alt-text="Cyclone® V E Development Kit" width="530px">
 </p>
 
 <p align="center"><strong>Cyclone® V E Development Kit</strong></p>
