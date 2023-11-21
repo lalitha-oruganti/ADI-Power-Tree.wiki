@@ -13,7 +13,7 @@ The Terasic DE10-Nano development kit, featuring an Cyclone® V SoC FPGA, is a r
 * HPS (Hard Processor System)
   * 800MHz dual-core ARM® Cortex®-A9 processor
   * 1GB DDR3 SDRAM (32-bit data bus)
-  * 1GB Ethernet PHY with RJ45 connector
+  * 1Gb Ethernet PHY with RJ45 connector
 
 
 
