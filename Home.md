@@ -22,7 +22,7 @@ Analog Devices' power management ICs and modules offer several benefits for mana
 <table style="width: 100%; border: 1px solid #ffffff;">
     <tr height="200">
     <td style="width: 35%; vertical-align: middle; color: #000000; background-color: #eaf3f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff; padding: 12px 15px;">
-    <strong>Validated Power Trees for Intel® FPGAs and SoCs</strong></td>
+    <strong>Intel® FPGAs and SoCs</strong></td>
     <td style="width: 65%; vertical-align: top; background-color: #eaf3f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff;"><br>     
     <ul style="margin: 0; line-height: 24px; text-decoration: none; color: #0084d5;">
     <li><a href="https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/MAX-10-NEEK-Development-Kit" style="padding-top: 5px; text-decoration: underline;">MAX 10 NEEK Development Kit</a></li>
@@ -43,7 +43,7 @@ Analog Devices' power management ICs and modules offer several benefits for mana
     </tr>
     <tr height="150">
     <td style="width: 35%; background-color: #f9f9f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff; padding: 12px 15px;">
-    <strong>Validated Power Trees for Lattice FPGAs and SoCs</strong></td>
+    <strong>Lattice FPGAs and SoCs</strong></td>
     <td style="width: 65%; vertical-align: top; background-color: #f9f9f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff; padding: 12px 15px;">
     <ul style="margin: 0; line-height: 24px; text-decoration: none; color: #0084d5;">
     <li><a href="https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board" style="text-decoration: underline;">Lattice Avant-E Evaluation Board</a></li>    
@@ -51,7 +51,7 @@ Analog Devices' power management ICs and modules offer several benefits for mana
     </td>
     </tr>
     <tr height="150">
-    <td style="width: 35%; color: #000000; font-family: 'Arrow Text', Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 14px; line-height: 18px; vertical-align: middle; background-color: #eaf3f9; border-right: 1px solid #ffffff; padding: 12px 15px;"><strong><h5>Validated Power Trees for NVIDIA FPGAs and SoCs</h5></strong></td>
+    <td style="width: 35%; color: #000000; font-family: 'Arrow Text', Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 14px; line-height: 18px; vertical-align: middle; background-color: #eaf3f9; border-right: 1px solid #ffffff; padding: 12px 15px;"><strong><h5>NVIDIA FPGAs and SoCs</h5></strong></td>
     <td style="width: 65%; font-family: 'Arrow Text', Arial, 'Helvetica Neue', Helvetica, sans-serif; font-size: 13px; line-height: 18px; vertical-align: top; background-color: #eaf3f9; border-right: 1px solid #ffffff; padding: 12px 15px;">
     <ul style="margin: 0; line-height: 24px; text-decoration: none; color: #0084d5;">
     <li><a href="https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board" style="font-size: 14px; font-family: 'Arrow Text', Arial, 'Helvetica Neue', Helvetica, sans-serif; color: #0084d5; line-height: 20px; text-decoration: underline;">NVIDIA® Jetson™ JetCarrier96 Carrier Board</a></li>
