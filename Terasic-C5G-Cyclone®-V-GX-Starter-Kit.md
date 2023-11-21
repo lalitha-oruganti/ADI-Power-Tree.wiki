@@ -10,8 +10,7 @@ The Cyclone® V Starter Kit presents a robust hardware design platform built aro
 * Six fractional PLLs
 * Two hard memory controllers
 * Six 3.125G transceivers
-* Quad-serial configuration device – EPCQ256 on FPGA Power Tree for the Terasic C5G Cyclone® V GX Starter Kit 12V@2A
-
+* Quad-serial configuration device – EPCQ256 on FPGA
 <br><br>
 
 <p align="center">
@@ -32,7 +31,7 @@ The Cyclone® V Starter Kit presents a robust hardware design platform built aro
 
 | Product | Description | Buy Now |
 |---------|-------------|---------|
-| LTC3605 | 315V, 5A Synchronous Step-Down Regulator | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true)|
+| LTC3605 | 15V, 5A Synchronous Step-Down Regulator | [Buy LTC3605](https://www.arrow.com/en/products/search?q=LTC3605&r=true)|
 | LTC3600 | 15V, 1.5A Synchronous Rail-to-Rail Single Resistor Step-Down Regulator | [Buy LTC3600](https://www.arrow.com/en/products/search?q=ltc3600&r=true)|
 | LT3080-1 | Parallelable 1.1A Adjustable Single Resistor Low Dropout Regulator | [Buy LT3080-1](https://www.arrow.com/en/products/search?q=lt3080-1&r=true)|
 | LTC3025-1 | 500mA Micropower VLDO Linear Regulators | [Buy LTC3025-1](https://www.arrow.com/en/products/search?q=LTC3025-1&r=true)|
