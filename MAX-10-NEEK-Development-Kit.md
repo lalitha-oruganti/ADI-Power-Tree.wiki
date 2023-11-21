@@ -1,15 +1,15 @@
 # MAX 10 NEEK Development Kit
 
-The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based upon the MAX10 family of Intel FPGAs. It offers a comprehensive design environment with everything embedded developers need to create a processing- based system. 
+The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based upon the MAX 10 family of Intel FPGAs. It offers a comprehensive design environment with everything embedded developers need to create a processing- based system. 
 
 ### Features
 
-* FPGA Device: MAX 10 10M50DAF484C6G Device
+* FPGA device: MAX 10 10M50DAF484C6G device
 * Integrated dual ADCs, each ADC supports 1 dedicated analog input and 8 dual function pins
 * 50K programmable logic elements
-* 1,638 Kbit M9K Memory
+* 1,638 Kbits M9K memory
 * 5,888 Kbits user flash memory
-* 144 18 × 18 Multiplier
+* 144 18 × 18 multiplier
 <br><br>
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Board%20Images/MAX10-removebg-preview.png" alt-text="MAX 10 NEEK Board Image" width="450">
