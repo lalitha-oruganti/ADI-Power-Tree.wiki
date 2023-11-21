@@ -6,7 +6,7 @@ Cyclone® V E development kit offers a comprehensive general-purpose development
 
 * Cyclone® V E FPGA - 5CEFA7F31I7N
 * MAX® V CPLD - 5M2210ZF256I5N system controller
-* On-board USB-Blaster II cable (USB, PHY, MAX V CPLD) and JTAG direct via JTAG header 
+* On-board USB-Blaster II cable (USB, PHY, MAX® V CPLD) and JTAG direct via JTAG header 
 * Multiple banks of DDR3 and LPDDR2 memory
 * LCD character display, LEDs, user switches, USB, and RJ-45 connectors
 
