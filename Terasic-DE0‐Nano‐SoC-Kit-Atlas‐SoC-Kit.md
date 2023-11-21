@@ -11,7 +11,7 @@ The DE0-Nano-SoC development kit from Terasic presents a robust hardware design 
 * HPS (Hard Processor System)
   * 925MHz dual-core ARM® Cortex®-A9 processor
   * 1GB DDR3 SDRAM (32-bit data bus)
-  * 1 Gigabit Ethernet PHY with RJ45 connector
+  * 1Gb Ethernet PHY with RJ45 connector
 
 
 <br><br>
