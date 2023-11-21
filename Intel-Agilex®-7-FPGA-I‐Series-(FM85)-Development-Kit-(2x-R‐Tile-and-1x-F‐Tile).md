@@ -41,7 +41,7 @@ The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototypi
 <p align="center">
     <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Agilex%207%20I-Series%20(FM85)%20Alternative%20Power%20Tree%20-%20Modules.jpg" alt-text="Alternative Modules Power Tree for the Intel Agilex® 7 FPGA I-Series (FM85) Development Kit" width="1200">
 </p>
-<p align="center"><strong>Alternative Modules Power Tree for the Intel Agilex® 7 FPGA I-Series (FM85) Development Kit</strong></p>
+<p align="center"><strong>Alternative Modules Power Tree for the Intel Agilex® 7 FPGA I-Series (FM85) Development Kit (2x R-Tile and 1x F-Tile)</strong></p>
 <br><br>
 
 
@@ -72,7 +72,7 @@ The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototypi
 | MAX77542 | 16V<sub>IN</sub>/16A, Quad-Phase High-Efficiency Buck Converter | [Buy MAX77542](https://www.arrow.com/en/products/search?q=MAX77542&r=true)|
 | LTM4700 | Dual 50A or Single 100A µModule Regulator with <br>Digital Power System Management | [Buy LTM4700](https://www.arrow.com/en/products/search?q=LTM4700&r=true)|
 | LTM4702 | 16V<sub>IN</sub>, 8A Ultralow Noise Silent Switcher μModule Regulator | [Buy LTM4702](https://www.arrow.com/en/products/search?q=LTM4702&r=true)|
-| LLTM4705 | 20V<sub>IN</sub>, Dual 5A or Single 10A Step-Down DC/DC μModule Regulator | [Buy LTM4705](https://www.arrow.com/en/products/search?q=LTM4705&r=true)|
+| LTM4705 | 20V<sub>IN</sub>, Dual 5A or Single 10A Step-Down DC/DC μModule Regulator | [Buy LTM4705](https://www.arrow.com/en/products/search?q=LTM4705&r=true)|
 | LTM4668A | Quad DC/DC µModule Regulator with Configurable 1.2A Output Array | [Buy LTM4668A](https://www.arrow.com/en/products/search?q=LTM4668A&r=true)|
 | LTC4365-1 | Overvoltage, Undervoltage and Reverse Supply Protection Controller | [Buy LTC4365-1](https://www.arrow.com/en/products/search?q=LTC4365-1&r=true)|
 | LT3042 | 20V, 200mA, Ultralow Noise, Ultrahigh PSRR RF Linear Regulator | [Buy LT3042](https://www.arrow.com/en/products/search?q=LT3042&r=true) |
