@@ -22,7 +22,7 @@ The Cyclone® V Starter Kit presents a robust hardware design platform built aro
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Terasic%20C5G%20Cyclone%20V%20GX%20Starter%20Kit%20Block%20diagram-9.jpg" alt-text="Power Tree for the Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="700">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Power-Tree-for-the-Terasic-C5G-Cyclone%C2%AE-V-GX-Starter-Kit_New.png" alt-text="Power Tree for the Terasic DE0-Nano-SoC Kit/Atlas-SoC Kit" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Terasic C5G Cyclone® V GX Starter Kit</strong></p>
 <br><br>
