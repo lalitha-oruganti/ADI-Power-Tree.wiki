@@ -22,7 +22,7 @@ The DE1-SoC development kit presents a robust hardware design platform built aro
 <br><br>
 
 <p align="center">
-    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Terasic%20DE1-SoC%20Development%20Kit%20Block%20diagram-6.jpg" alt-text="Cyclone® V GT FPGA Development Kit block diagram" width="700">
+    <img src="https://github.com/lalitha-oruganti/ADI-Power-Tree/blob/main/Block%20Diagrams/Power-Tree-for-the-Terasic-DE1-SoC-Development-Kit_New.png" alt-text="Cyclone® V GT FPGA Development Kit block diagram" width="700">
 </p>
 <p align="center"><strong>Power Tree for the Terasic DE1-SoC Development Kit</strong></p>
 <br><br>
