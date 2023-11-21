@@ -1,6 +1,6 @@
 # Intel® Cyclone® 10 LP FPGA Evaluation Kit
 
-The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for evaluating the performance and features of the Intel® Cyclone 10 LP FPGA device. The evaluation kit includes a RoHS and CE compliant Intel® Cyclone® 10 LP FPGA Evaluation Board. 
+The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for evaluating the performance and features of the Intel® Cyclone® 10 LP FPGA device. The evaluation kit includes a RoHS and CE compliant Intel® Cyclone® 10 LP FPGA Evaluation Board. 
 
 ### Features
 
