@@ -7,7 +7,7 @@ The Terasic DE10-Nano development kit, featuring an Cyclone® V SoC FPGA, is a r
 * FPGA Device
   * Cyclone® V SE 5CSEBA6U23I7 device (110K LEs)
   * Serial configuration device EPCS128
-  * USB-Blaster II onboard for programming; JTAG mode
+  * USB-Blaster II on-board for programming; JTAG mode
   * HDMI TX, compatible with DVI 1.0 and HDCP v1.4
 
 * HPS (Hard Processor System)
