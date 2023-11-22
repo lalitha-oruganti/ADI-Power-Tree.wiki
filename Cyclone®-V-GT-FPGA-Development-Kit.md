@@ -8,7 +8,7 @@ to develop low-cost and low-power FPGA system-level designs and achieve rapid re
 * FPGA prototyping
 * FPGA power measurement
 * Transceiver I/O performance up to 5.0Gbps
-* PCI Express® (PCIe®) Gen 2 x4 (at 5.0Gbps per lane)
+* PCI Express® (PCIe) Gen 2 x4 (at 5.0Gbps per lane)
 * Endpoint or root port support
 * 1Gb x16 sync flash
 * 384MB x40 hard memory controller (HMC) DDR3 SDRAM with ECC
