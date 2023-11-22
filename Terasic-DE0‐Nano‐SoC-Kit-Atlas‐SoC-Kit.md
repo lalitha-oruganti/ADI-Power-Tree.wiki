@@ -7,7 +7,7 @@ The DE0-Nano-SoC development kit from Terasic presents a robust hardware design 
 * FPGA Device
   * Cyclone® V SE 5CSEMA4U23C6N device
   * Serial configuration device
-  * USB-Blaster II onboard for programming; JTAG mode
+  * USB-Blaster II on-board for programming; JTAG mode
 * HPS (Hard Processor System)
   * 925MHz dual-core ARM® Cortex®-A9 processor
   * 1GB DDR3 SDRAM (32-bit data bus)
