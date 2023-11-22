@@ -24,7 +24,7 @@ Analog Devices' power management ICs and modules offer several benefits for mana
     <th style="width: 55%; vertical-align: middle; color: #000000; background-color: #eaf3f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff; padding: 12px 15px;">
     <h3>Intel® FPGAs and SoCs</strong></h3>
     <th style="width: 45%; background-color: #f9f9f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff; padding: 12px 15px;">
-        <h3>NVIDIA/Lattice FPGAs and SoCs</h3></th>
+        <h3>Lattice/NVIDIA FPGAs and SoCs</h3></th>
     </tr>
     <tr>
         <td style="width: 55%; vertical-align: top; background-color: #eaf3f9; border-right: 1px solid #ffffff; border-bottom: 1px solid #ffffff;"><br>     
