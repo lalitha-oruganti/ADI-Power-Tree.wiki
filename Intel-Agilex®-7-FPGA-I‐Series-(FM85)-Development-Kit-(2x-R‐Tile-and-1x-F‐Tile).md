@@ -1,6 +1,6 @@
 # Intel Agilex® 7 FPGA I-Series (FM85) Development Kit (2x R-Tile and 1x F-Tile)
 
-The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototyping and reference platform for designs needing PCI Express® (PCIe®) 5.0, Compute Express Link (CXL), or 400G Ethernet connectivity.
+The Intel Agilex® 7 FPGA I-Series development kit delivers a complete prototyping and reference platform for designs needing PCI Express® (PCIe) 5.0, Compute Express Link (CXL), or 400G Ethernet connectivity.
 
 ### Features
 
