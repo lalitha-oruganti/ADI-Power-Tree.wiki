@@ -18,5 +18,5 @@
 ### [Validated Power Trees for Lattice FPGAs and SoCs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
 * [Lattice Avant-E Evaluation Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
 
-### [Validated Power Trees for NVIDIA FPGAs and SoCs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
+### [Validated Power Trees for NVIDIA FPGAs and GPUs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
 * [NVIDIA® Jetson™ JetCarrier96 Carrier Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
