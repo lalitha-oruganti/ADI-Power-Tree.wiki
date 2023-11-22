@@ -9,7 +9,7 @@ The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for 
 * 1 ADC with 9 input channels in Intel® MAX® 10 FPGA
 * 10/100/1000Mbps Ethernet with RGMII Interface to Intel® Cyclone® 10 LP FPGA
 * 128Mbit 8-bit width HyperRAM memory
-* 100MBs throughput @ only 400 LE's and 12 I/O
+* 100MBs throughput @ only 400 LEs and 12 I/O
 
 <br><br>
 <p align="center">
