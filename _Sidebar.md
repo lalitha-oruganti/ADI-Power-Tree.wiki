@@ -15,8 +15,8 @@
 * [Intel Agilex® 7 FPGA F-Series Transceiver-SoC (FM61) Development Kit (P-Tile and E-Tile)](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel-Agilex%C2%AE-7-FPGA-F%E2%80%90Series-Transceiver%E2%80%90SoC-(FM61)-Development-Kit-(P%E2%80%90Tile-and-E%E2%80%90Tile))
 * [Intel Agilex® 7 FPGA I-Series (FM85) Development Kit (2x R-Tile and 1x F-Tile)](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Intel-Agilex%C2%AE-7-FPGA-I%E2%80%90Series-(FM85)-Development-Kit-(2x-R%E2%80%90Tile-and-1x-F%E2%80%90Tile))
 
-### [Validated Power Trees for Lattice FPGAs and SoCs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
+### [Validated Power Trees for Lattice FPGA](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
 * [Lattice Avant-E Evaluation Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/Lattice-Avant%E2%80%90E-Evaluation-Board)
 
-### [Validated Power Trees for NVIDIA FPGAs and GPUs](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
+### [Validated Power Trees for NVIDIA GPU](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
 * [NVIDIA® Jetson™ JetCarrier96 Carrier Board](https://github.com/lalitha-oruganti/ADI-Power-Tree/wiki/JetCarrier96-Carrier-Board)
