@@ -8,8 +8,8 @@ The DE1-SoC development kit presents a robust hardware design platform built aro
 * Dual-core ARM® Cortex®-A9 (HPS)
 * 85K programmable logic elements
 * 4,450Kbits embedded memory
-* 6 fractional PLLs
-* 2 hard memory controllers
+* Six fractional PLLs
+* Two hard memory controllers
 
 
 <br><br>
