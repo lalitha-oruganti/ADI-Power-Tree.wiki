@@ -6,7 +6,7 @@ The Intel® Cyclone® 10 LP Evaluation Kit provides an easy-to-use platform for 
 
 * Intel® Cyclone® 10 LP FPGA (P/N: 10CL025YU256I7G) with 25K LEs
 * Intel® MAX® 10 FPGA with pre-programmed system manager, ASSP functions (Not user-programmable)
-* 1 ADC with 9 input channels in Intel® MAX® 10 FPGA
+* One ADC with nine input channels in Intel® MAX® 10 FPGA
 * 10/100/1000Mbps Ethernet with RGMII Interface to Intel® Cyclone® 10 LP FPGA
 * 128Mbit 8-bit-width HyperRAM memory
 * 100MBs throughput @ only 400 LEs and 12 I/O
