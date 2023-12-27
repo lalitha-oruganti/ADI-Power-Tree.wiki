@@ -6,7 +6,7 @@ The Avant-E evaluation board features the Avant-E FPGA in the LFG1156 package. T
 ### Features
 
 * Avant-E FPGA (LAV-AT-500E-3LFG1156C)
-* General purpose input/output (GPIO) breakout with 2 FMC, PMOD, and Raspberry PI connectors
+* General-purpose input/output (GPIO) breakout with 2 FMC, PMOD, and Raspberry PI connectors
 * Total of 95 wide-range I/O and 468 high-speed differential I/O (234 pairs) extended on-board
 * USB-B (Mini) connection for device programming
 * On-board boot flash – 512Mb Serial Peripheral Interface (SPI) flash, with single/dual/quad support
