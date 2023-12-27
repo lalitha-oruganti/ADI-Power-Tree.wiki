@@ -1,6 +1,6 @@
 # Terasic C5G Cyclone® V GX Starter Kit
 
-The Cyclone® V Starter Kit presents a robust hardware design platform built around the Cyclone® V GX FPGA, which is optimized for the lowest cost and power requirement for transceiver applications with industry-leading programmable logic for ultimate design flexibility.
+The Cyclone® V Starter Kit presents a robust hardware design platform built around the Cyclone® V GX FPGA. It features industry-leading programmable logic offering ultimate design flexibility, and is optimized for transceiver applications with the lowest cost and power requirements.
 
 ### Features
 
