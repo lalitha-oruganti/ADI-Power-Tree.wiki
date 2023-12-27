@@ -5,7 +5,7 @@ The MAX 10 NEEK from Terasic is a full featured embedded evaluation kit based up
 ### Features
 
 * FPGA device: MAX 10 10M50DAF484C6G device
-* Integrated dual ADCs, each ADC supports 1 dedicated analog input and 8 dual function pins
+* Integrated dual ADCs, each ADC supports one dedicated analog input and 8 dual-function pins
 * 50K programmable logic elements
 * 1,638Kbits M9K memory
 * 5,888Kbits user flash memory
