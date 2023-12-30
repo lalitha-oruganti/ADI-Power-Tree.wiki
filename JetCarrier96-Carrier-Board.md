@@ -8,7 +8,7 @@ The JetCarrier96 carrier board is a reference design for the NVIDIA® Jetson™ 
 * MicroATX form factor
 * PCIe card slots
 * USB 2.0 and USB 3.2 Gen 2 ports
-* 1GB Ethernet LAN port
+* 1Gb Ethernet LAN port
 * Sensor expansion
 
 <br><br>
